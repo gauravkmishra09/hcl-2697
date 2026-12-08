@@ -28,3 +28,13 @@ bin/
 ### Mac OS ###
 .DS_Store
 target/
+
+# Dependencies and build output
+**/node_modules/
+**/dist/
+**/target/
+**/.DS_Store
+
+# IDE files
+**/.idea/workspace.xml
+**/.idea/tasks.xml

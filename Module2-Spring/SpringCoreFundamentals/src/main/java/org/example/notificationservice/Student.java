@@ -1,4 +1,4 @@
-package org.example.notificationservice;
+package org.example.notificationService;
 
 import jakarta.annotation.PostConstruct;
 import jakarta.annotation.PreDestroy;
@@ -9,22 +9,23 @@ import org.springframework.stereotype.Component;
 @Component
 @Scope("prototype")
 public class Student {
-    private final NotificationService notificationService;
-
+    private  notificationService NotificationService;
     @Autowired
-    public Student(NotificationService notificationService) {
-        this.notificationService = notificationService;
+    public  Student(notificationService NotificationService){
+        this.NotificationService=NotificationService;
+    }
+    public void notifyStudent(){
+        NotificationService.sendMsg("you are a great loser");
     }
 
-    public void notifyStudent() {
-        notificationService.sendMsg("Your Assessment is scheduled");
-    }
+
     @PostConstruct
-    public void init(){
-        System.out.println("Object Created");
+        public  void init(){
+        System.out.println("object created");
     }
+
     @PreDestroy
-    public void destroy(){
-        System.out.println("Object Destroyed");
+        public void destroy(){
+        System.out.println("object destroyed");
     }
 }

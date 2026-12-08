@@ -1,5 +1,6 @@
-package org.example.notificationservice;
+package org.example.notificationService;
 
-public interface NotificationService {
-    void sendMsg(String msg);
+
+public interface notificationService {
+    public void sendMsg(String msg);
 }

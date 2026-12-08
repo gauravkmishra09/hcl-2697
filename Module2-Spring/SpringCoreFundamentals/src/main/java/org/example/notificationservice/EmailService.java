@@ -1,13 +1,12 @@
-package org.example.notificationservice;
+package org.example.notificationService;
 
-import org.springframework.context.annotation.Primary;
 import org.springframework.stereotype.Component;
 
 @Component
-@Primary
-public class EmailService implements NotificationService {
+public class EmailService implements notificationService {
+
     @Override
     public void sendMsg(String msg) {
-        System.out.println("Email Service: " + msg);
+        System.out.println("Email Service"+msg);
     }
 }

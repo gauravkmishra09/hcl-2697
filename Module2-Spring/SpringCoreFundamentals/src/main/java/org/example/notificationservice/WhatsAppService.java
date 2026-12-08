@@ -1,11 +1,9 @@
-package org.example.notificationservice;
+package org.example.notificationService;
 
-import org.springframework.stereotype.Component;
+public class WhatsappService implements  notificationService{
 
-@Component
-public class WhatsAppService implements NotificationService {
     @Override
     public void sendMsg(String msg) {
-        System.out.println("WhatsApp Service: " + msg);
+        System.out.println("Whatsapp Service"+msg);
     }
 }

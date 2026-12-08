@@ -3,6 +3,7 @@
   <component name="VcsDirectoryMappings">
     <mapping directory="" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/Module2-Spring/SpringBoot/hrmsFrontend" vcs="Git" />
-    <mapping directory="$PROJECT_DIR$/javaBasics" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/hrms_frontend/hcl-frontend" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/module1/javaBasics" vcs="Git" />
   </component>
 </project>

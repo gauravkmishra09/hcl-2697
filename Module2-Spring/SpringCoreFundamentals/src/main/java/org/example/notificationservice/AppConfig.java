@@ -1,9 +1,9 @@
-package org.example.notificationservice;
+package org.example.notificationService;
 
 import org.springframework.context.annotation.ComponentScan;
 import org.springframework.context.annotation.Configuration;
 
 @Configuration
-@ComponentScan("org.example.notificationservice")
+@ComponentScan("org.example.notificationService")
 public class AppConfig {
 }

@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/SpringCoreFundamentals.iml" filepath="$PROJECT_DIR$/SpringCoreFundamentals.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/HCL JAVA Full Stack.iml" filepath="$PROJECT_DIR$/.idea/HCL JAVA Full Stack.iml" />
     </modules>
   </component>
 </project>

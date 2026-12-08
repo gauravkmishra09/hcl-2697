@@ -4,7 +4,7 @@ services:
     container_name: mysql-dev
     restart: always
     environment:
-      MYSQL_ROOT_PASSWORD: root123
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?MYSQL_ROOT_PASSWORD must be set}
       MYSQL_DATABASE: jwtdemo
     ports:
       - "3307:3306"
